@@ -1,0 +1,4 @@
+PoC scratch file — gVisor retrigger chain test.
+Branch ini hanya untuk membuktikan APPROVE dari user NONE
+terbawa saat rebase diff-identik. Bukan kode produksi.
+Test repo: forreplit008-arch/gvisor-gate-test (fork gagal 403, base dialihkan ke oktetod/Tes).
